@@ -1,28 +1,52 @@
-<!-- 1. Avisa ao navegador que este arquivo usa a versão moderna do HTML (HTML5) -->
-<!DOCTYPE html>
+<!-- Avisa ao navegador que este arquivo usa a versão moderna do HTML (HTML5) -->
+<!doctype html>
 
-<!-- 2. Abre a "caixa principal" do site e avisa que o idioma é Português do Brasil -->
+<!-- Abre a "caixa principal" do site e avisa que o idioma é Português do Brasil -->
 <html lang="pt-BR">
+  <!-- Abre o "cérebro" da página (configurações invisíveis para quem acessa o site) -->
+  <head>
+    <!-- Garante que acentos e cedilhas (como em "Maçã" e "Feijão") não fiquem bugados -->
+    <meta charset="UTF-8" />
 
-<!-- 3. Abre o "cérebro" da página (configurações invisíveis para quem acessa o site) -->
-<head>
+    <!-- Faz o site se adaptar perfeitamente ao tamanho da tela de celulares e tablets -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- 4. Garante que acentos e cedilhas (como em "Maçã" e "Feijão") não fiquem bugados -->
-  <meta charset="UTF-8">
+    <!-- Define o nome que aparece lá em cima, na aba do navegador -->
+    <title>Lista de Compras</title>
+  </head>
 
-  <!-- 5. Faz o site se adaptar perfeitamente ao tamanho da tela de celulares e tablets -->
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Abre o "corpo" da página (tudo o que o usuário realmente vê na tela) -->
+  <body>
+    <!-- Define a área principal e mais importante do conteúdo da página -->
+    <main>
+      <!-- Cria o título principal (o maior e mais relevante da tela) -->
+      <h1>Lista de Compras</h1>
 
-  <!-- 6. Define o nome que aparece lá em cima, na aba do navegador -->
-  <title>Lista de Compras</title>
+      <!-- Abre o formulário que agrupa os controles de envio de novos itens -->
+      <form id="form-item">
+        <!-- Cria a etiqueta de texto conectada ao campo de digitação -->
+        <label for="campo-produto">Novo produto:</label>
 
-</head>
+        <!-- Cria a caixinha de texto onde o usuário digita o nome do item -->
+        <input
+          type="text"
+          id="campo-produto"
+          placeholder="Ex: Café, Arroz..."
+          required
+        />
 
-<!-- 8. Abre o "corpo" da página (tudo o que o usuário realmente vê na tela) -->
-<body>
+        <!-- Cria o botão clicável que envia o formulário -->
+        <button type="submit">Adicionar</button>
+      </form>
 
-  <!-- O conteúdo visível da sua lista de compras vai entrar aqui dentro! -->
+      <!-- Inicia uma lista não ordenada (com bolinhas) para guardar os produtos -->
+      <ul id="lista-compras">
+        <!-- Representa o primeiro item individual dentro da lista -->
+        <li>Leite integral</li>
 
-</body>
-
+        <!-- Representa o segundo item individual dentro da lista -->
+        <li>Pão francês</li>
+      </ul>
+    </main>
+  </body>
 </html>
