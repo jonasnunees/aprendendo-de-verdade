@@ -13,6 +13,9 @@
 
     <!-- Define o nome que aparece lá em cima, na aba do navegador -->
     <title>Lista de Compras</title>
+
+    <!-- Conecta o arquivo de estilos CSS (cores, fontes, tamanhos, etc.) -->
+    <link rel="stylesheet" href="style.css" />
   </head>
 
   <!-- Abre o "corpo" da página (tudo o que o usuário realmente vê na tela) -->
@@ -22,31 +25,34 @@
       <!-- Cria o título principal (o maior e mais relevante da tela) -->
       <h1>Lista de Compras</h1>
 
-      <!-- Abre o formulário que agrupa os controles de envio de novos itens -->
-      <form id="form-item">
-        <!-- Cria a etiqueta de texto conectada ao campo de digitação -->
-        <label for="campo-produto">Novo produto:</label>
+      <!-- Área que contém o formulário e a lista de produtos -->
+      <section id="container-lista">
+        <!-- Abre o formulário que agrupa os controles de envio de novos itens -->
+        <form id="form-item">
+          <!-- Cria a etiqueta de texto conectada ao campo de digitação -->
+          <label for="campo-produto">Novo produto:</label>
 
-        <!-- Cria a caixinha de texto onde o usuário digita o nome do item -->
-        <input
-          type="text"
-          id="campo-produto"
-          placeholder="Ex: Café, Arroz..."
-          required
-        />
+          <!-- Cria a caixinha de texto onde o usuário digita o nome do item -->
+          <input
+            type="text"
+            id="campo-produto"
+            placeholder="Ex: Café, Arroz..."
+            required
+          />
 
-        <!-- Cria o botão clicável que envia o formulário -->
-        <button type="submit">Adicionar</button>
-      </form>
+          <!-- Cria o botão clicável que envia o formulário -->
+          <button type="submit">Adicionar</button>
+        </form>
 
-      <!-- Inicia uma lista não ordenada (com bolinhas) para guardar os produtos -->
-      <ul id="lista-compras">
-        <!-- Representa o primeiro item individual dentro da lista -->
-        <li>Leite integral</li>
+        <!-- Inicia uma lista não ordenada (com bolinhas) para guardar os produtos -->
+        <ul id="lista-compras">
+          <!-- Representa o primeiro item individual dentro da lista -->
+          <li class="comprado">Leite integral</li>
 
-        <!-- Representa o segundo item individual dentro da lista -->
-        <li>Pão francês</li>
-      </ul>
+          <!-- Representa o segundo item individual dentro da lista -->
+          <li class="comprado">Pão francês</li>
+        </ul>
+      </section>
     </main>
   </body>
 </html>
